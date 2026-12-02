@@ -1,0 +1,8 @@
+Repository: https://github.com/uncpchasontodd/uncp-acm-postproject
+Website: https://uncp-acm-build-together.kindheartedbream16.chatgpt.site/
+
+Screenshots of the website pages and a combined PDF are in the repository's docs folder.
+
+Tools used: React, TypeScript, HTML/CSS, Vinext, Vite, Cloudflare Workers, D1, Drizzle, Git, GitHub, and ChatGPT with Codex. These tools were used to build responsive pages, registration and login, protected profiles, event RSVPs, saved resources, database storage, tests, and documentation.
+
+AI assistance: The course instructions and previous project submissions were supplied as context. The implementation request was "so now do this," accompanied by the postproject assignment and technology chart. ChatGPT assisted with planning, coding, testing, screenshots, and documentation. More detail is in docs/TOOLS_AND_PROMPTS.md. Sample events are labeled, and the dashboard screenshot shows its sign-in requirement.

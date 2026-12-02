@@ -16,7 +16,7 @@ This post-project extends the membership workflow explored in Project Parts 1–
 | Node.js test runner and SQLite | Ran API integration tests against the actual request handler and generated SQL schema.                                                                       |
 | Git and GitHub                 | Version control and the repository required for submission.                                                                                                  |
 | Browser inspection             | Checked rendered pages and account interactions and captured website screenshots. See TEST_RESULTS.md for the observed scope.                                |
-| Sites hosting                  | Published the application with a persistent SQL database. The initial preview was private; the owner later approved public chapter pages. Member data remains protected.                                                                 |
+| Sites hosting                  | Published the application with a persistent SQL database. The chapter pages were made public after owner approval; member data remains protected.                                                                 |
 
 ## Prompts and inputs
 

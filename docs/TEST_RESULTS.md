@@ -2,10 +2,26 @@
 
 Date: December 1, 2026.
 
-TypeScript checking, the production build, and all 12 API integration tests passed. The tests execute the actual request handler and generated SQL migration in isolated SQLite databases. Coverage includes salted password verification, registration validation and duplicates, parameterized login and SQL injection attempts, session rotation and expiry, anonymous access rejection, origin and CSRF protection, account isolation, profile ownership, RSVPs, bookmarks, logout, calendar output, rate limits, and request size limits.
+## Code checks
 
-After owner approval for public access, browser checks confirmed rendering of Home, Our Chapter, Events, all four event details, Resources, Join, Sign In, the protected dashboard entry, and the custom not-found page. Event and resource category filters worked. An empty event search displayed feedback and Clear filters restored the list. Typing `git` in resource search retained the input and displayed one result. A sample calendar file downloaded, and an anonymous RSVP redirected to Sign In with the correct return path. Direct dashboard access displayed the sign-in requirement without private profile data.
+TypeScript checking and the production build passed. All 12 API integration tests passed against the actual request handler and generated SQL migration in isolated SQLite databases. The tests cover password salts and verification, normalized registration, duplicate and invalid account rejection, parameterized login and SQL injection attempts, session rotation and expiry, anonymous access rejection, cross-origin and CSRF protection, account isolation, profile ownership, RSVP persistence and cancellation, resource bookmarks, logout, calendar output, authentication rate limits, and request size limits.
 
-The hosted D1 binding contains the expected members, sessions, rsvps, bookmarks, and auth_attempts tables.
+## Browser checks
 
-Thirteen original JPEG captures and a combined 16-page PDF were created and visually inspected. Their file upload remains incomplete because the execution workspace disconnected. Authenticated browser account flows and mobile-device emulation were not exercised; the account flows are covered by backend integration tests. No real user credentials or private profiles were included in the captures.
+The published website was opened anonymously after the owner authorized public access. The following were observed in the browser:
+
+- Home, Our Chapter, Events, all four event details, Resources, Join, Sign In, the protected dashboard entry, and the custom not-found page rendered successfully.
+- The Events category filter reduced the list to one Career event. A search with no matches displayed the empty state, and Clear filters restored all four events.
+- The Resources Development filter displayed three items. Typing `git` character by character left the search value intact and displayed one resource.
+- The sample `.ics` calendar downloaded through the event page.
+- An anonymous RSVP action redirected to Sign In with the correct return path.
+- Direct access to `/dashboard` displayed the sign-in requirement and no private profile information.
+- The homepage document width did not exceed the desktop viewport.
+
+The hosted D1 database binding was inspected and contains the expected `members`, `sessions`, `rsvps`, `bookmarks`, and `auth_attempts` tables.
+
+## Evidence and limits
+
+Thirteen original JPEG captures are included: twelve full-page page captures and one homepage viewport preview. Each full-page image was visually inspected. The dashboard image intentionally shows its signed-out state. Authenticated browser account flows were not exercised; their behavior is covered by the API integration tests. No user credentials or private member records are included in the screenshots.
+
+The managed local preview service was unavailable, so browser evidence was captured from the deployed site. Device emulation was unavailable; the responsive CSS is implemented, but no mobile-device visual pass is claimed. The backend tests use SQLite and do not claim to be a production network test.

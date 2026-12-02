@@ -8,20 +8,18 @@ https://github.com/uncpchasontodd/uncp-acm-postproject
 
 https://uncp-acm-build-together.kindheartedbream16.chatgpt.site/
 
-The chapter pages are publicly viewable. Member profiles and saved data require website authentication.
+The chapter pages are publicly viewable. Member profiles, RSVPs, bookmarks, and profile changes require a website account and server-side session.
 
-## Tools and AI use
+## Screenshots
 
-React and TypeScript provide page components and forms. CSS supplies the responsive design. Vinext and Vite handle routing and production builds. Cloudflare Workers runs the backend, and D1 with Drizzle stores SQL records. The membership workflow builds on the concepts from the earlier PHP/MySQL projects; the earlier submissions were not modified.
+The [screenshot gallery](screenshots/README.md) includes full-page captures of Home, Our Chapter, Events, all four event detail pages, Resources, Join, Sign In, the protected dashboard entry, and the not-found page. The [screenshot PDF](UNCP_ACM_Screenshots.pdf) collects the evidence in one document. The dashboard capture shows the sign-in requirement and contains no private member data.
 
-ChatGPT with Codex assisted with planning, coding, tests, screenshots, and documentation. The student supplied the instructions and earlier submissions, clarified which files were instructions and which were submitted work, and requested "so now do this" with the postproject assignment screenshots. See TOOLS_AND_PROMPTS.md for the expanded disclosure.
+## Short description of tools and AI use
 
-## Screenshot status
+The project uses React and TypeScript for page components and forms, CSS for responsive design, Vinext and Vite for routing and production builds, Cloudflare Workers for backend endpoints, and D1 with Drizzle migrations for persistent SQL data. It extends the membership concepts from the earlier PHP/MySQL exercises; the earlier submissions were not modified.
 
-Thirteen browser captures were created: twelve full-page page captures and a homepage viewport preview. A 16-page screenshot PDF was generated and visually checked. The dashboard capture shows the signed-out login requirement and contains no private member data.
-
-The execution workspace disconnected before those files could be uploaded. The screenshots and PDF are not yet published in this repository. This requirement remains unfinished; the captured files must be recovered and uploaded before the assignment is fully ready to submit.
+ChatGPT with Codex assisted with planning, page layouts, registration and login, sessions, profiles, RSVPs, saved resources, integration tests, screenshots, and documentation. The student supplied the course instructions and prior submissions, clarified which documents were instructions and which files were submitted work, and requested: "so now do this," with the post-project screenshots. The full disclosure and implementation briefs are in [Tools and Prompts](TOOLS_AND_PROMPTS.md).
 
 ## Verification
 
-TypeScript checks, the production build, and all 12 backend integration tests passed. Browser checks covered public pages, event and resource filters, empty search feedback, calendar download, and protected-action sign-in requirements. Authenticated account behavior is covered by integration tests rather than an authenticated browser capture.
+TypeScript checks, the production build, and all 12 backend integration tests passed. Browser checks covered the public pages, event and resource filters, an empty search state, calendar download, and sign-in requirements for protected actions. The dashboard's authenticated data flows are covered by the integration tests rather than a browser capture. See [Test Results](TEST_RESULTS.md) for the exact scope.

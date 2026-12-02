@@ -2,6 +2,8 @@
 
 A complete coursework website for the UNCP ACM Chapter. It carries the registration, login, session, and profile concepts from the earlier PHP/MySQL exercises into a React and TypeScript application with a persistent SQL database. The original submitted projects are unchanged and are not included in this repository.
 
+![Homepage preview](docs/screenshots/00-home-preview.jpg)
+
 ## What works
 
 - Responsive Home and Our Chapter pages, with official university source links.
@@ -71,7 +73,7 @@ To add real chapter events, edit `lib/content.ts`, replace the illustrative date
 
 ## Hosting and access
 
-The project is prepared for a Cloudflare Worker with a D1 binding named `DB`. The Sites publication workflow reads `.openai/hosting.json`, applies committed migrations, and publishes the built app. The chapter pages are publicly viewable with owner approval. Member profiles and saved data still require a chapter website account. An instructor can also run the GitHub source locally using the instructions above. GitHub Pages alone cannot run this backend.
+The project is prepared for a Cloudflare Worker with a D1 binding named `DB`. The Sites publication workflow reads `.openai/hosting.json`, applies committed migrations, and publishes the built app. The chapter pages are publicly viewable after owner approval. Protected member data still requires a chapter website account. An instructor can also run the GitHub source locally using the instructions above. GitHub Pages alone cannot run this backend.
 
 Do not commit local runtime databases, `.env` files, session tokens, or passwords. The supplied ignore rules exclude runtime state and generated builds.
 
@@ -81,6 +83,6 @@ Repository: https://github.com/uncpchasontodd/uncp-acm-postproject
 
 Website: https://uncp-acm-build-together.kindheartedbream16.chatgpt.site/ (public chapter pages; member profiles require website login)
 
-See [the tools and prompts write-up](docs/TOOLS_AND_PROMPTS.md), [security notes](docs/SECURITY.md), and [test results](docs/TEST_RESULTS.md). The [submission text](docs/SUBMISSION.md) is included. Twelve full-page captures and a homepage preview were created and visually inspected. The screenshot file upload is unfinished because the execution workspace disconnected. Those image files and the combined PDF are not yet available in this repository.
+See [the tools and prompts write-up](docs/TOOLS_AND_PROMPTS.md), [security notes](docs/SECURITY.md), and [test results](docs/TEST_RESULTS.md). The [submission text](docs/SUBMISSION.md) is included. The [screenshot gallery](docs/screenshots/README.md) contains twelve full-page page captures and a homepage viewport preview. The [screenshot PDF](docs/UNCP_ACM_Screenshots.pdf) collects them for review. The protected dashboard capture shows the signed-out login requirement.
 
 The chapter description and listed contacts are based on the [official UNCP Mathematics and Computer Science department directory](https://www.uncp.edu/academics/colleges-and-schools/college-of-arts-and-sciences/mathematics-and-computer-science/index.html), checked December 1, 2026. Typography uses DM Sans and Space Grotesk with local system fallbacks; icons use Lucide. The code and event illustrations are built with HTML, CSS, and icons.
