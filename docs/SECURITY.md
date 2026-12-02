@@ -12,7 +12,7 @@ Authentication attempt counters limit both an IP window and an account window. T
 
 The site accepts UNCP-domain email addresses, but does not send mail or prove ownership, university enrollment, chapter approval, or national ACM membership. No password recovery, administrator console, payments, email notifications, or public member directory is implemented. These functions are not represented as working features.
 
-The hosting access gate is separate from chapter website authentication. The preview is private to its owner by default. Instructors need suitable hosting access to visit it, or can run the GitHub source locally. Do not publish the coursework security-demonstration programs from Parts 1–3 as part of this site.
+The hosting access gate is separate from chapter website authentication. The chapter pages are public with owner approval; website member profiles and saved data still require authentication. Instructors can visit the public chapter pages or run the GitHub source locally. Do not publish the coursework security-demonstration programs from Parts 1–3 as part of this site.
 
 ## References
 

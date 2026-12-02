@@ -1,27 +1,27 @@
 # Postproject submission
 
-## Website
-
-https://uncp-acm-build-together.kindheartedbream16.chatgpt.site/
-
-The website is implemented and deployed. Its hosting access is currently private. Member authentication is separate from the hosting access gate.
-
 ## Repository
 
 https://github.com/uncpchasontodd/uncp-acm-postproject
 
-This repository contains the website source, database migration, tests, setup instructions, and tools-and-prompts disclosure.
+## Website
 
-## Short description of tools and AI use
+https://uncp-acm-build-together.kindheartedbream16.chatgpt.site/
 
-The project uses React and TypeScript for the frontend, CSS for responsive design, Vinext and Vite for routing and builds, Cloudflare Workers for the backend, and D1 with Drizzle migrations for persistent SQL storage. The membership workflow builds on the concepts from the earlier PHP/MySQL projects. The earlier submissions were used only as references and were not changed.
+The chapter pages are publicly viewable. Member profiles and saved data require website authentication.
 
-ChatGPT with Codex assisted with planning the website, implementing page layouts and forms, creating registration and login features, adding database-backed profiles, RSVPs and bookmarks, writing integration tests, and preparing documentation. The student supplied the course instructions and earlier submissions, clarified which files were instructions versus submitted work, and requested: “so now do this,” with the post-project assignment screenshots. The expanded disclosure is in `docs/TOOLS_AND_PROMPTS.md`.
+## Tools and AI use
 
-## Screenshots
+React and TypeScript provide page components and forms. CSS supplies the responsive design. Vinext and Vite handle routing and production builds. Cloudflare Workers runs the backend, and D1 with Drizzle stores SQL records. The membership workflow builds on the concepts from the earlier PHP/MySQL projects; the earlier submissions were not modified.
 
-Screenshot capture is awaiting access to the rendered website. The managed local preview service is unavailable, and the private hosted website requires a separate browser sign-in. Screenshots have not been fabricated or marked as complete.
+ChatGPT with Codex assisted with planning, coding, tests, screenshots, and documentation. The student supplied the instructions and earlier submissions, clarified which files were instructions and which were submitted work, and requested "so now do this" with the postproject assignment screenshots. See TOOLS_AND_PROMPTS.md for the expanded disclosure.
 
-## Verified so far
+## Screenshot status
 
-TypeScript checking and the production build passed. All 12 backend integration tests passed. Browser interactions, responsive layout, and screenshots remain to be verified after access is available. See `docs/TEST_RESULTS.md`.
+Thirteen browser captures were created: twelve full-page page captures and a homepage viewport preview. A 16-page screenshot PDF was generated and visually checked. The dashboard capture shows the signed-out login requirement and contains no private member data.
+
+The execution workspace disconnected before those files could be uploaded. The screenshots and PDF are not yet published in this repository. This requirement remains unfinished; the captured files must be recovered and uploaded before the assignment is fully ready to submit.
+
+## Verification
+
+TypeScript checks, the production build, and all 12 backend integration tests passed. Browser checks covered public pages, event and resource filters, empty search feedback, calendar download, and protected-action sign-in requirements. Authenticated account behavior is covered by integration tests rather than an authenticated browser capture.
