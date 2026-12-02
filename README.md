@@ -1,6 +1,6 @@
 # UNCP ACM Chapter Website
 
-A complete coursework website for the UNCP ACM Chapter. It carries the registration, login, session, and profile concepts from the earlier PHP/MySQL exercises into a React and TypeScript application with a persistent SQL database. The original submitted projects are unchanged and are not included in this repository.
+A UNCP ACM chapter website with events, resources, member accounts, and a dashboard.
 
 ![Homepage preview](docs/screenshots/00-home-preview.jpg)
 
@@ -67,7 +67,7 @@ The tests execute the real API handler against SQLite using the generated schema
 | `db/schema.ts` and `drizzle/`               | Database schema and generated SQL migrations.                                                         |
 | `tests/api.test.mjs`                        | Backend integration checks with isolated in-memory databases.                                         |
 | `worker/`, `scripts/`, and `vite.config.ts` | Framework and hosting infrastructure from the supplied starter.                                       |
-| `docs/`                                     | Tools and prompts disclosure, test results, security limits, and submission materials.                |
+| `docs/`                                     | Tools and prompt notes, test results, security limits, and submission materials.                |
 
 To add real chapter events, edit `lib/content.ts`, replace the illustrative dates and locations, and update the sample-content notices consistently. No real meeting schedule is invented here.
 
